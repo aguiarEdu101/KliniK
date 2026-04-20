@@ -55,3 +55,5 @@ Os arquivos serão gerados na pasta `dist/`.
 - **Curso**: Superior de Tecnologia em Análise e Desenvolvimento de Sistemas
 - **Modalidade**: Virtual - Campus Virtual
 - **Matrícula**: 72501858 - Matriculado (1º Semestre - EAD 2026)
+- **Contato / WhatsApp**: (61) 98574-3374
+- **LinkedIn**: [linkedin.com/in/eduardoaguiardearaujo](https://www.linkedin.com/in/eduardoaguiardearaujo/)
