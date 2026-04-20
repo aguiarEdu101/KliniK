@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "KliniK",
+    "title": "KliniK — Agendamento de Consultas Médicas",
+    "description": "Agende suas consultas médicas online com facilidade. KliniK conecta você aos melhores profissionais de saúde.",
+    "url": "https://klinik.com.br",
+    "copyright": "© 2026 KliniK. Todos os direitos reservados."
+  },
+  "navigation": [
+    { "label": "Início", "href": "#hero" },
+    { "label": "Sobre", "href": "#about" },
+    { "label": "Como Funciona", "href": "#how-it-works" },
+    { "label": "Depoimentos", "href": "#testimonials" },
+    { "label": "Equipe", "href": "#team" },
+    { "label": "Contato", "href": "#contact" }
+  ],
+  "hero": {
+    "headline": "Agende sua consulta médica com facilidade",
+    "subheadline": "Conectamos você aos melhores profissionais de saúde. Agendamento rápido, seguro e 100% online.",
+    "ctaText": "Agendar Consulta",
+    "ctaHref": "#contact"
+  },
+  "about": {
+    "title": "Sobre a KliniK",
+    "paragraphs": [
+      "A KliniK nasceu com a missão de simplificar o acesso à saúde. Acreditamos que agendar uma consulta médica deve ser tão fácil quanto pedir um café.",
+      "Nossa plataforma conecta pacientes a profissionais de saúde qualificados, oferecendo agendamento online em diversas especialidades. Sem filas, sem burocracia — apenas cuidado com a sua saúde."
+    ],
+    "services": [
+      "Agendamento online 24/7",
+      "Mais de 30 especialidades médicas",
+      "Confirmação instantânea",
+      "Lembretes automáticos por SMS e e-mail"
+    ]
+  },
+  "howItWorks": {
+    "title": "Como Funciona",
+    "steps": [
+      {
+        "icon": "Search",
+        "title": "Escolha a Especialidade",
+        "description": "Encontre o profissional ideal entre mais de 30 especialidades médicas disponíveis na nossa plataforma."
+      },
+      {
+        "icon": "CalendarDays",
+        "title": "Selecione Data e Horário",
+        "description": "Escolha o melhor dia e horário para sua consulta. Disponibilidade em tempo real, sem surpresas."
+      },
+      {
+        "icon": "CheckCircle",
+        "title": "Confirme seu Agendamento",
+        "description": "Receba a confirmação instantânea por e-mail e SMS. Pronto! Sua consulta está agendada."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Depoimentos",
+    "items": [
+      {
+        "name": "Ana Carolina Silva",
+        "text": "Agendei minha consulta em menos de 2 minutos! A plataforma é super intuitiva e recebi a confirmação na hora. Recomendo demais!",
+        "rating": 5
+      },
+      {
+        "name": "Roberto Mendes",
+        "text": "Finalmente uma forma prática de marcar consulta. Não preciso mais ligar e ficar esperando na linha. Excelente serviço!",
+        "rating": 5
+      },
+      {
+        "name": "Juliana Ferreira",
+        "text": "Uso a KliniK para toda a minha família. Os lembretes por SMS são muito úteis e nunca mais perdi uma consulta.",
+        "rating": 4
+      }
+    ]
+  },
+  "team": {
+    "title": "Nossa Equipe",
+    "members": [
+      {
+        "name": "Dra. Mariana Costa",
+        "role": "Cardiologista",
+        "bio": "Especialista em cardiologia com 15 anos de experiência. Formada pela USP com residência no InCor.",
+        "image": "/images/team-mariana.webp"
+      },
+      {
+        "name": "Dr. Felipe Oliveira",
+        "role": "Dermatologista",
+        "bio": "Referência em dermatologia clínica e estética. Membro da Sociedade Brasileira de Dermatologia.",
+        "image": "/images/team-felipe.webp"
+      },
+      {
+        "name": "Dra. Camila Santos",
+        "role": "Pediatra",
+        "bio": "Pediatra dedicada ao cuidado integral da criança. Especialização em neonatologia pela UNICAMP.",
+        "image": "/images/team-camila.webp"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Tem alguma dúvida ou quer agendar sua consulta? Preencha o formulário abaixo.",
+    "successMessage": "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+    "fields": {
+      "name": "Nome",
+      "email": "E-mail",
+      "city": "Cidade",
+      "state": "Estado"
+    }
+  },
+  "states": [
+    "AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA",
+    "MT", "MS", "MG", "PA", "PB", "PR", "PE", "PI", "RJ", "RN",
+    "RS", "RO", "RR", "SC", "SP", "SE", "TO"
+  ],
+  "footer": {
+    "description": "Simplificando o acesso à saúde com tecnologia e cuidado.",
+    "contactInfo": {
+      "phone": "(11) 9999-8888",
+      "email": "contato@klinik.com.br",
+      "address": "Av. Paulista, 1000 — São Paulo, SP"
+    },
+    "socialLinks": [
+      { "name": "Instagram", "icon": "Instagram", "href": "#" },
+      { "name": "Facebook", "icon": "Facebook", "href": "#" },
+      { "name": "LinkedIn", "icon": "Linkedin", "href": "#" }
+    ]
+  }
+}
