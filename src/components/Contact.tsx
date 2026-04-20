@@ -119,9 +119,10 @@ export default function Contact() {
                     id="state"
                     name="state"
                     required
+                    defaultValue=""
                     className="w-full rounded-lg border border-gray-300 px-4 py-3 text-gray-900 bg-white focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all appearance-none"
                   >
-                    <option value="" disabled selected>
+                    <option value="" disabled>
                       Selecione...
                     </option>
                     {states.map((state) => (
