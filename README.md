@@ -48,3 +48,10 @@ Os arquivos serão gerados na pasta `dist/`.
 - **SEO Otimizado**: Meta tags completas, sitemap.xml e robots.txt.
 - **Acessibilidade**: Contrastes validados e navegação por teclado (WCAG AA).
 - **Formulário**: Validação HTML5 e feedback visual de sucesso.
+
+## 👨‍🎓 Autor / Informações Acadêmicas
+
+**Eduardo Aguiar de Araujo**
+- **Curso**: Superior de Tecnologia em Análise e Desenvolvimento de Sistemas
+- **Modalidade**: Virtual - Campus Virtual
+- **Matrícula**: 72501858 - Matriculado (1º Semestre - EAD 2026)
