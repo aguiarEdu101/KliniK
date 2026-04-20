@@ -2,6 +2,8 @@
 
 Landing page moderna para a KliniK, uma empresa especializada em agendamentos de consultas médicas.
 
+**🔗 Link em Produção:** [https://easyklinich.web.app](https://easyklinich.web.app)
+
 ## 🚀 Tecnologias
 
 - **React 18**
