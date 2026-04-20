@@ -4,6 +4,7 @@ import About from "./components/About";
 import HowItWorks from "./components/HowItWorks";
 import Testimonials from "./components/Testimonials";
 import Team from "./components/Team";
+import Contact from "./components/Contact";
 import "./index.css";
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <HowItWorks />
         <Testimonials />
         <Team />
+        <Contact />
       </main>
     </div>
   );
