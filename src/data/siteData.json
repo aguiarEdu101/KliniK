@@ -80,19 +80,19 @@
         "name": "Dra. Mariana Costa",
         "role": "Cardiologista",
         "bio": "Especialista em cardiologia com 15 anos de experiência. Formada pela USP com residência no InCor.",
-        "image": "/images/team-mariana.webp"
+        "image": "/images/team-mariana.png"
       },
       {
         "name": "Dr. Felipe Oliveira",
         "role": "Dermatologista",
         "bio": "Referência em dermatologia clínica e estética. Membro da Sociedade Brasileira de Dermatologia.",
-        "image": "/images/team-felipe.webp"
+        "image": "/images/team-felipe.png"
       },
       {
         "name": "Dra. Camila Santos",
         "role": "Pediatra",
         "bio": "Pediatra dedicada ao cuidado integral da criança. Especialização em neonatologia pela UNICAMP.",
-        "image": "/images/team-camila.webp"
+        "image": "/images/team-camila.png"
       }
     ]
   },
