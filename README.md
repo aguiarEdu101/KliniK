@@ -1,30 +1,48 @@
-# React + TypeScript + Vite
+# KliniK — Agendamento de Consultas Médicas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page moderna para a KliniK, uma empresa especializada em agendamentos de consultas médicas.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 18**
+- **Vite 5**
+- **TypeScript**
+- **TailwindCSS** + **shadcn/ui**
+- **Vitest** + **Testing Library**
+- **Lucide Icons**
 
-## Expanding the ESLint configuration
+## 📦 Como rodar localmente
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+1. Instale as dependências:
+   ```bash
+   npm install
+   ```
 
-- Configure the top-level `parserOptions` property like this:
+2. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json', './tsconfig.app.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+3. Abra `http://localhost:5173` no seu navegador.
+
+## 🧪 Testes
+
+Para rodar a suíte de testes:
+```bash
+npm run test
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+## 🏗️ Build para Produção
+
+Para gerar os arquivos estáticos otimizados para produção:
+```bash
+npm run build
+```
+Os arquivos serão gerados na pasta `dist/`.
+
+## 📈 Funcionalidades
+- **Design Responsivo**: Adaptado para todos os dispositivos.
+- **Componentes Reutilizáveis**: Construídos com Tailwind e React.
+- **SEO Otimizado**: Meta tags completas, sitemap.xml e robots.txt.
+- **Acessibilidade**: Contrastes validados e navegação por teclado (WCAG AA).
+- **Formulário**: Validação HTML5 e feedback visual de sucesso.
